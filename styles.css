@@ -2,6 +2,11 @@
   box-sizing: border-box;
   margin: 0;
 }
+
+body{
+    background-color: #050505;
+}
+
 h1{
     text-align: center;
     margin-top: 20px;
@@ -9,11 +14,11 @@ h1{
     color: #333;
 }
 .calculator {
-  background-color: #f2f2f2;
+  background-color: #353434;
   padding: 20px;
   max-width: 400px;
   margin: 0 auto;
-  border: solid 1px #ccc;
+  border: solid 1px #000146;
   box-shadow: 0 2px 5px rgba(0, 0, 0, 0.3);
   border-radius: 5px;
   margin-top: 50px;
